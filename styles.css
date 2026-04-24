@@ -227,7 +227,7 @@ ul {
   padding-top: 100px;
   background: 
     linear-gradient(to right, rgba(2, 6, 12, 0.95) 30%, rgba(2, 6, 12, 0.4) 100%),
-    url('freepik_expanda_2859377158.png');
+    url('hero-bg.png');
   background-size: cover;
   background-position: center;
   position: relative;
@@ -878,7 +878,7 @@ ul {
     padding-bottom: 60px;
     background: 
       linear-gradient(rgba(2, 6, 12, 0.85), rgba(2, 6, 12, 0.85)),
-      url('freepik_expanda_2859377158.png');
+      url('hero-bg.png');
     background-size: cover;
     background-position: center;
   }
